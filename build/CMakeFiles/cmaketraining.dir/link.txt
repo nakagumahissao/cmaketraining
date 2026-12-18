@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/cmaketraining.dir/link.d CMakeFiles/cmaketraining.dir/main.cpp.o -o cmaketraining

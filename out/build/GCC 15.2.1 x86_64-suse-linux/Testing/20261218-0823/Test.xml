@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Linux-g++"
+	BuildStamp="20261218-0823-Experimental"
+	Name="suse.nakaguma"
+	Generator="ctest-4.5.1"
+	CompilerName="/usr/bin/g++"
+	CompilerVersion="16.2.1"
+	OSName="Linux"
+	Hostname="suse.nakaguma"
+	OSRelease="7.3.8-1-default"
+	OSVersion="#1 SMP PREEMPT_DYNAMIC Mon Dec  7 07:50:55 UTC 2026 (896cf5f)"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="25"
+	ModelID="80"
+	ModelName="AMD Ryzen 5 PRO 5650G with Radeon Graphics"
+	ProcessorCacheSize="512"
+	NumberOfLogicalCPU="3"
+	NumberOfPhysicalCPU="3"
+	TotalVirtualMemory="16795"
+	TotalPhysicalMemory="16788"
+	LogicalProcessorsPerPhysical="1"
+	ProcessorClockFrequency="3892.592041"
+	>
+	<Testing>
+		<StartDateTime>Dec 18 17:28 JST</StartDateTime>
+		<StartTestTime>1797582498</StartTestTime>
+		<TestList/>
+		<EndDateTime>Dec 18 17:28 JST</EndDateTime>
+		<EndTestTime>1797582498</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/cmaketraining.dir/main.cpp.o -c /home/sandro/Projects/CPP/cmaketraining/main.cpp",
+  "file": "/home/sandro/Projects/CPP/cmaketraining/main.cpp",
+  "output": "CMakeFiles/cmaketraining.dir/main.cpp.o"
+}
+]

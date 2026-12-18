@@ -1,0 +1,1868 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    searched_directories:
+      - "/home/sandro/.npm-global/bin/uname"
+      - "/home/sandro/.local/bin/uname"
+      - "/home/sandro/.cargo/bin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 7.3.8-1-default - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    searched_directories:
+      - "/home/sandro/.npm-global/bin/gmake"
+      - "/home/sandro/.local/bin/gmake"
+      - "/home/sandro/.cargo/bin/gmake"
+      - "/usr/local/bin/gmake"
+    found: "/usr/bin/gmake"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/4.5.1/CompilerIdC/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/home/sandro/.npm-global/bin/dlltool"
+      - "/home/sandro/.local/bin/dlltool"
+      - "/home/sandro/.cargo/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/bin/dlltool"
+      - "/snap/bin/dlltool"
+      - "/var/lib/snapd/snap/bin/dlltool"
+      - "/home/sandro/.dotnet/dlltool"
+      - "/home/sandro/.dotnet/tools/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/home/sandro/.npm-global/bin/tapi"
+      - "/home/sandro/.local/bin/tapi"
+      - "/home/sandro/.cargo/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/bin/tapi"
+      - "/snap/bin/tapi"
+      - "/var/lib/snapd/snap/bin/tapi"
+      - "/home/sandro/.dotnet/tapi"
+      - "/home/sandro/.dotnet/tools/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-16.2"
+    found: "/usr/bin/gcc-ar-16"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-16.2"
+    found: "/usr/bin/gcc-ranlib-16"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/4.5.1/CompilerIdCXX/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-16.2"
+    found: "/usr/bin/gcc-ar-16"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-16.2"
+    found: "/usr/bin/gcc-ranlib-16"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-8kVmps"
+      binary: "/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-8kVmps"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-8kVmps'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_90a41/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_90a41.dir/build.make CMakeFiles/cmTC_90a41.dir/build
+        gmake[1]: Entering directory '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-8kVmps'
+        Building C object CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o
+        /usr/bin/gcc   -v -o CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-suse-linux
+        Configured with: ../configure CFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' CXXFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' XCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' TCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' GDCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -g' --prefix=/usr --infodir=/usr/share/info --mandir=/usr/share/man --libdir=/usr/lib64 --libexecdir=/usr/lib64 --enable-languages=c,c++,objc,fortran,obj-c++,ada,go,d,jit,m2,cobol,algol68 --enable-offload-targets=nvptx-none,amdgcn-amdhsa, --enable-offload-defaulted --without-cuda-driver --enable-host-shared --enable-checking=release --disable-werror --with-gxx-include-dir=/usr/include/c++/16 --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --enable-ssp --disable-libssp --disable-libvtv --enable-cet=auto --disable-libcc1 --enable-plugin --with-bugurl=https://bugs.opensuse.org/ --with-pkgversion='SUSE Linux' --with-slibdir=/lib64 --with-system-zlib --enable-libstdcxx-allocator=new --disable-libstdcxx-pch --enable-libphobos --enable-version-specific-runtime-libs --with-gcc-major-version-only --enable-linker-build-id --enable-linux-futex --enable-gnu-indirect-function --program-suffix=-16 --without-system-libunwind --enable-multilib --with-arch-32=x86-64 --with-tune=generic --with-build-config=bootstrap-lto-lean --enable-link-serialization --build=x86_64-suse-linux --host=x86_64-suse-linux
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20261106 (SUSE Linux) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90a41.dir/'
+         /usr/lib64/gcc/x86_64-suse-linux/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_90a41.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccXbDJzJ.s
+        GNU C23 (SUSE Linux) version 16.2.1 20261106 (x86_64-suse-linux)
+        	compiled by GNU C version 16.2.1 20261106, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib64/gcc/x86_64-suse-linux/16/include
+         /usr/local/include
+         /usr/lib64/gcc/x86_64-suse-linux/16/include-fixed
+         /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 00000000000000000000000000000000
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90a41.dir/'
+         /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/as -v --64 -o CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o /tmp/ccXbDJzJ.s
+        GNU assembler version 2.47.0 (x86_64-suse-linux) using BFD version (GNU Binutils; openSUSE Tumbleweed) 2.47.0.20260921-3
+        COMPILER_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/
+        LIBRARY_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_90a41
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_90a41.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/gcc
+        COLLECT_LTO_WRAPPER=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-suse-linux
+        Configured with: ../configure CFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' CXXFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' XCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' TCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' GDCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -g' --prefix=/usr --infodir=/usr/share/info --mandir=/usr/share/man --libdir=/usr/lib64 --libexecdir=/usr/lib64 --enable-languages=c,c++,objc,fortran,obj-c++,ada,go,d,jit,m2,cobol,algol68 --enable-offload-targets=nvptx-none,amdgcn-amdhsa, --enable-offload-defaulted --without-cuda-driver --enable-host-shared --enable-checking=release --disable-werror --with-gxx-include-dir=/usr/include/c++/16 --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --enable-ssp --disable-libssp --disable-libvtv --enable-cet=auto --disable-libcc1 --enable-plugin --with-bugurl=https://bugs.opensuse.org/ --with-pkgversion='SUSE Linux' --with-slibdir=/lib64 --with-system-zlib --enable-libstdcxx-allocator=new --disable-libstdcxx-pch --enable-libphobos --enable-version-specific-runtime-libs --with-gcc-major-version-only --enable-linker-build-id --enable-linux-futex --enable-gnu-indirect-function --program-suffix=-16 --without-system-libunwind --enable-multilib --with-arch-32=x86-64 --with-tune=generic --with-build-config=bootstrap-lto-lean --enable-link-serialization --build=x86_64-suse-linux --host=x86_64-suse-linux
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20261106 (SUSE Linux) 
+        COMPILER_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/
+        LIBRARY_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_90a41' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_90a41.'
+         /usr/lib64/gcc/x86_64-suse-linux/16/collect2 -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccObUwrI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90a41 /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o
+        collect2 version 16.2.1 20261106
+        /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccObUwrI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90a41 /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o
+        GNU ld (GNU Binutils; openSUSE Tumbleweed) 2.47.0.20260921-3
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_90a41' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_90a41.'
+        /usr/bin/gcc  -v -Wl,-v CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -o cmTC_90a41
+        gmake[1]: Leaving directory '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-8kVmps'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib64/gcc/x86_64-suse-linux/16/include]
+          add: [/usr/local/include]
+          add: [/usr/lib64/gcc/x86_64-suse-linux/16/include-fixed]
+          add: [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib64/gcc/x86_64-suse-linux/16/include] ==> [/usr/lib64/gcc/x86_64-suse-linux/16/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/lib64/gcc/x86_64-suse-linux/16/include-fixed] ==> [/usr/lib64/gcc/x86_64-suse-linux/16/include-fixed]
+        collapse include dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/include] ==> [/usr/x86_64-suse-linux/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib64/gcc/x86_64-suse-linux/16/include;/usr/local/include;/usr/lib64/gcc/x86_64-suse-linux/16/include-fixed;/usr/x86_64-suse-linux/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-8kVmps']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_90a41/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_90a41.dir/build.make CMakeFiles/cmTC_90a41.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-8kVmps']
+        ignore line: [Building C object CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/gcc   -v -o CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-suse-linux]
+        ignore line: [Configured with: ../configure CFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' CXXFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' XCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' TCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' GDCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -g' --prefix=/usr --infodir=/usr/share/info --mandir=/usr/share/man --libdir=/usr/lib64 --libexecdir=/usr/lib64 --enable-languages=c c++ objc fortran obj-c++ ada go d jit m2 cobol algol68 --enable-offload-targets=nvptx-none amdgcn-amdhsa  --enable-offload-defaulted --without-cuda-driver --enable-host-shared --enable-checking=release --disable-werror --with-gxx-include-dir=/usr/include/c++/16 --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --enable-ssp --disable-libssp --disable-libvtv --enable-cet=auto --disable-libcc1 --enable-plugin --with-bugurl=https://bugs.opensuse.org/ --with-pkgversion='SUSE Linux' --with-slibdir=/lib64 --with-system-zlib --enable-libstdcxx-allocator=new --disable-libstdcxx-pch --enable-libphobos --enable-version-specific-runtime-libs --with-gcc-major-version-only --enable-linker-build-id --enable-linux-futex --enable-gnu-indirect-function --program-suffix=-16 --without-system-libunwind --enable-multilib --with-arch-32=x86-64 --with-tune=generic --with-build-config=bootstrap-lto-lean --enable-link-serialization --build=x86_64-suse-linux --host=x86_64-suse-linux]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20261106 (SUSE Linux) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90a41.dir/']
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_90a41.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccXbDJzJ.s]
+        ignore line: [GNU C23 (SUSE Linux) version 16.2.1 20261106 (x86_64-suse-linux)]
+        ignore line: [	compiled by GNU C version 16.2.1 20261106  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/include-fixed]
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 00000000000000000000000000000000]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90a41.dir/']
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/as -v --64 -o CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o /tmp/ccXbDJzJ.s]
+        ignore line: [GNU assembler version 2.47.0 (x86_64-suse-linux) using BFD version (GNU Binutils]
+        ignore line: [ openSUSE Tumbleweed) 2.47.0.20260921-3]
+        ignore line: [COMPILER_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/]
+        ignore line: [LIBRARY_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_90a41]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_90a41.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-suse-linux]
+        ignore line: [Configured with: ../configure CFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' CXXFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' XCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' TCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' GDCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -g' --prefix=/usr --infodir=/usr/share/info --mandir=/usr/share/man --libdir=/usr/lib64 --libexecdir=/usr/lib64 --enable-languages=c c++ objc fortran obj-c++ ada go d jit m2 cobol algol68 --enable-offload-targets=nvptx-none amdgcn-amdhsa  --enable-offload-defaulted --without-cuda-driver --enable-host-shared --enable-checking=release --disable-werror --with-gxx-include-dir=/usr/include/c++/16 --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --enable-ssp --disable-libssp --disable-libvtv --enable-cet=auto --disable-libcc1 --enable-plugin --with-bugurl=https://bugs.opensuse.org/ --with-pkgversion='SUSE Linux' --with-slibdir=/lib64 --with-system-zlib --enable-libstdcxx-allocator=new --disable-libstdcxx-pch --enable-libphobos --enable-version-specific-runtime-libs --with-gcc-major-version-only --enable-linker-build-id --enable-linux-futex --enable-gnu-indirect-function --program-suffix=-16 --without-system-libunwind --enable-multilib --with-arch-32=x86-64 --with-tune=generic --with-build-config=bootstrap-lto-lean --enable-link-serialization --build=x86_64-suse-linux --host=x86_64-suse-linux]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20261106 (SUSE Linux) ]
+        ignore line: [COMPILER_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/]
+        ignore line: [LIBRARY_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_90a41' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_90a41.']
+        link line: [ /usr/lib64/gcc/x86_64-suse-linux/16/collect2 -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccObUwrI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90a41 /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/collect2] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so] ==> skip value of -plugin
+          arg [-plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccObUwrI.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_90a41] ==> skip value of -o
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o]
+          arg [-L/usr/lib64/gcc/x86_64-suse-linux/16] ==> dir [/usr/lib64/gcc/x86_64-suse-linux/16]
+          arg [-L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64] ==> dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib] ==> dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib]
+          arg [-L/usr/lib64/gcc/x86_64-suse-linux/16/../../..] ==> dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
+          arg [-latomic_asneeded] ==> lib [atomic_asneeded]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/crtend.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/crtend.o]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o]
+        ignore line: [collect2 version 16.2.1 20261106]
+        link line: [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccObUwrI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90a41 /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o] ==> linker [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld]
+        link line: [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccObUwrI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90a41 /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccObUwrI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_90a41 /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_90a41.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o]
+        linker tool for 'C': /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -m;elf_x86_64
+        collapse obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o] ==> [/usr/lib64/crt1.o]
+        collapse obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o] ==> [/usr/lib64/crti.o]
+        collapse obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o] ==> [/usr/lib64/crtn.o]
+        collapse library dir [/usr/lib64/gcc/x86_64-suse-linux/16] ==> [/usr/lib64/gcc/x86_64-suse-linux/16]
+        collapse library dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64] ==> [/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib] ==> [/usr/x86_64-suse-linux/lib]
+        collapse library dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../..] ==> [/usr/lib64]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s_asneeded;atomic_asneeded;c;gcc;gcc_s_asneeded]
+        implicit objs: [/usr/lib64/crt1.o;/usr/lib64/crti.o;/usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o;/usr/lib64/gcc/x86_64-suse-linux/16/crtend.o;/usr/lib64/crtn.o]
+        implicit dirs: [/usr/lib64/gcc/x86_64-suse-linux/16;/usr/lib64;/lib64;/usr/x86_64-suse-linux/lib;/lib;/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld" "-v"
+      GNU ld (GNU Binutils; openSUSE Tumbleweed) 2.47.0.20260921-3
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-3PvKph"
+      binary: "/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-3PvKph"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-3PvKph'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d691e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d691e.dir/build.make CMakeFiles/cmTC_d691e.dir/build
+        gmake[1]: Entering directory '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-3PvKph'
+        Building CXX object CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/g++   -v -o CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/g++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-suse-linux
+        Configured with: ../configure CFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' CXXFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' XCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' TCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' GDCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -g' --prefix=/usr --infodir=/usr/share/info --mandir=/usr/share/man --libdir=/usr/lib64 --libexecdir=/usr/lib64 --enable-languages=c,c++,objc,fortran,obj-c++,ada,go,d,jit,m2,cobol,algol68 --enable-offload-targets=nvptx-none,amdgcn-amdhsa, --enable-offload-defaulted --without-cuda-driver --enable-host-shared --enable-checking=release --disable-werror --with-gxx-include-dir=/usr/include/c++/16 --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --enable-ssp --disable-libssp --disable-libvtv --enable-cet=auto --disable-libcc1 --enable-plugin --with-bugurl=https://bugs.opensuse.org/ --with-pkgversion='SUSE Linux' --with-slibdir=/lib64 --with-system-zlib --enable-libstdcxx-allocator=new --disable-libstdcxx-pch --enable-libphobos --enable-version-specific-runtime-libs --with-gcc-major-version-only --enable-linker-build-id --enable-linux-futex --enable-gnu-indirect-function --program-suffix=-16 --without-system-libunwind --enable-multilib --with-arch-32=x86-64 --with-tune=generic --with-build-config=bootstrap-lto-lean --enable-link-serialization --build=x86_64-suse-linux --host=x86_64-suse-linux
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20261106 (SUSE Linux) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d691e.dir/'
+         /usr/lib64/gcc/x86_64-suse-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_d691e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccVgSi9m.s
+        GNU C++20 (SUSE Linux) version 16.2.1 20261106 (x86_64-suse-linux)
+        	compiled by GNU C version 16.2.1 20261106, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/16
+         /usr/include/c++/16/x86_64-suse-linux
+         /usr/include/c++/16/backward
+         /usr/lib64/gcc/x86_64-suse-linux/16/include
+         /usr/local/include
+         /usr/lib64/gcc/x86_64-suse-linux/16/include-fixed
+         /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 00000000000000000000000000000000
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d691e.dir/'
+         /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/as -v --64 -o CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccVgSi9m.s
+        GNU assembler version 2.47.0 (x86_64-suse-linux) using BFD version (GNU Binutils; openSUSE Tumbleweed) 2.47.0.20260921-3
+        COMPILER_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/
+        LIBRARY_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_d691e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d691e.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/g++
+        COLLECT_LTO_WRAPPER=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-suse-linux
+        Configured with: ../configure CFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' CXXFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' XCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' TCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' GDCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -g' --prefix=/usr --infodir=/usr/share/info --mandir=/usr/share/man --libdir=/usr/lib64 --libexecdir=/usr/lib64 --enable-languages=c,c++,objc,fortran,obj-c++,ada,go,d,jit,m2,cobol,algol68 --enable-offload-targets=nvptx-none,amdgcn-amdhsa, --enable-offload-defaulted --without-cuda-driver --enable-host-shared --enable-checking=release --disable-werror --with-gxx-include-dir=/usr/include/c++/16 --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --enable-ssp --disable-libssp --disable-libvtv --enable-cet=auto --disable-libcc1 --enable-plugin --with-bugurl=https://bugs.opensuse.org/ --with-pkgversion='SUSE Linux' --with-slibdir=/lib64 --with-system-zlib --enable-libstdcxx-allocator=new --disable-libstdcxx-pch --enable-libphobos --enable-version-specific-runtime-libs --with-gcc-major-version-only --enable-linker-build-id --enable-linux-futex --enable-gnu-indirect-function --program-suffix=-16 --without-system-libunwind --enable-multilib --with-arch-32=x86-64 --with-tune=generic --with-build-config=bootstrap-lto-lean --enable-link-serialization --build=x86_64-suse-linux --host=x86_64-suse-linux
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20261106 (SUSE Linux) 
+        COMPILER_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/
+        LIBRARY_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d691e' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d691e.'
+         /usr/lib64/gcc/x86_64-suse-linux/16/collect2 -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccaV4y8x.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d691e /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o
+        collect2 version 16.2.1 20261106
+        /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccaV4y8x.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d691e /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o
+        GNU ld (GNU Binutils; openSUSE Tumbleweed) 2.47.0.20260921-3
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d691e' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d691e.'
+        /usr/bin/g++  -v -Wl,-v CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_d691e
+        gmake[1]: Leaving directory '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-3PvKph'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/16]
+          add: [/usr/include/c++/16/x86_64-suse-linux]
+          add: [/usr/include/c++/16/backward]
+          add: [/usr/lib64/gcc/x86_64-suse-linux/16/include]
+          add: [/usr/local/include]
+          add: [/usr/lib64/gcc/x86_64-suse-linux/16/include-fixed]
+          add: [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/16] ==> [/usr/include/c++/16]
+        collapse include dir [/usr/include/c++/16/x86_64-suse-linux] ==> [/usr/include/c++/16/x86_64-suse-linux]
+        collapse include dir [/usr/include/c++/16/backward] ==> [/usr/include/c++/16/backward]
+        collapse include dir [/usr/lib64/gcc/x86_64-suse-linux/16/include] ==> [/usr/lib64/gcc/x86_64-suse-linux/16/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/lib64/gcc/x86_64-suse-linux/16/include-fixed] ==> [/usr/lib64/gcc/x86_64-suse-linux/16/include-fixed]
+        collapse include dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/include] ==> [/usr/x86_64-suse-linux/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/16;/usr/include/c++/16/x86_64-suse-linux;/usr/include/c++/16/backward;/usr/lib64/gcc/x86_64-suse-linux/16/include;/usr/local/include;/usr/lib64/gcc/x86_64-suse-linux/16/include-fixed;/usr/x86_64-suse-linux/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-3PvKph']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d691e/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_d691e.dir/build.make CMakeFiles/cmTC_d691e.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/sandro/Projects/CPP/cmaketraining/out/build/GCC 15.2.1 x86_64-suse-linux/CMakeFiles/CMakeScratch/TryCompile-3PvKph']
+        ignore line: [Building CXX object CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/g++   -v -o CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/g++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-suse-linux]
+        ignore line: [Configured with: ../configure CFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' CXXFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' XCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' TCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' GDCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -g' --prefix=/usr --infodir=/usr/share/info --mandir=/usr/share/man --libdir=/usr/lib64 --libexecdir=/usr/lib64 --enable-languages=c c++ objc fortran obj-c++ ada go d jit m2 cobol algol68 --enable-offload-targets=nvptx-none amdgcn-amdhsa  --enable-offload-defaulted --without-cuda-driver --enable-host-shared --enable-checking=release --disable-werror --with-gxx-include-dir=/usr/include/c++/16 --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --enable-ssp --disable-libssp --disable-libvtv --enable-cet=auto --disable-libcc1 --enable-plugin --with-bugurl=https://bugs.opensuse.org/ --with-pkgversion='SUSE Linux' --with-slibdir=/lib64 --with-system-zlib --enable-libstdcxx-allocator=new --disable-libstdcxx-pch --enable-libphobos --enable-version-specific-runtime-libs --with-gcc-major-version-only --enable-linker-build-id --enable-linux-futex --enable-gnu-indirect-function --program-suffix=-16 --without-system-libunwind --enable-multilib --with-arch-32=x86-64 --with-tune=generic --with-build-config=bootstrap-lto-lean --enable-link-serialization --build=x86_64-suse-linux --host=x86_64-suse-linux]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20261106 (SUSE Linux) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d691e.dir/']
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_d691e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccVgSi9m.s]
+        ignore line: [GNU C++20 (SUSE Linux) version 16.2.1 20261106 (x86_64-suse-linux)]
+        ignore line: [	compiled by GNU C version 16.2.1 20261106  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/16]
+        ignore line: [ /usr/include/c++/16/x86_64-suse-linux]
+        ignore line: [ /usr/include/c++/16/backward]
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/include-fixed]
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 00000000000000000000000000000000]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d691e.dir/']
+        ignore line: [ /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/as -v --64 -o CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccVgSi9m.s]
+        ignore line: [GNU assembler version 2.47.0 (x86_64-suse-linux) using BFD version (GNU Binutils]
+        ignore line: [ openSUSE Tumbleweed) 2.47.0.20260921-3]
+        ignore line: [COMPILER_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/]
+        ignore line: [LIBRARY_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_d691e]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d691e.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-suse-linux]
+        ignore line: [Configured with: ../configure CFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' CXXFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' XCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' TCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -Werror=return-type -g' GDCFLAGS=' -fcf-protection -O2 -funwind-tables -fasynchronous-unwind-tables -fstack-clash-protection -g' --prefix=/usr --infodir=/usr/share/info --mandir=/usr/share/man --libdir=/usr/lib64 --libexecdir=/usr/lib64 --enable-languages=c c++ objc fortran obj-c++ ada go d jit m2 cobol algol68 --enable-offload-targets=nvptx-none amdgcn-amdhsa  --enable-offload-defaulted --without-cuda-driver --enable-host-shared --enable-checking=release --disable-werror --with-gxx-include-dir=/usr/include/c++/16 --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --enable-ssp --disable-libssp --disable-libvtv --enable-cet=auto --disable-libcc1 --enable-plugin --with-bugurl=https://bugs.opensuse.org/ --with-pkgversion='SUSE Linux' --with-slibdir=/lib64 --with-system-zlib --enable-libstdcxx-allocator=new --disable-libstdcxx-pch --enable-libphobos --enable-version-specific-runtime-libs --with-gcc-major-version-only --enable-linker-build-id --enable-linux-futex --enable-gnu-indirect-function --program-suffix=-16 --without-system-libunwind --enable-multilib --with-arch-32=x86-64 --with-tune=generic --with-build-config=bootstrap-lto-lean --enable-link-serialization --build=x86_64-suse-linux --host=x86_64-suse-linux]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20261106 (SUSE Linux) ]
+        ignore line: [COMPILER_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/]
+        ignore line: [LIBRARY_PATH=/usr/lib64/gcc/x86_64-suse-linux/16/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib/:/usr/lib64/gcc/x86_64-suse-linux/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d691e' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d691e.']
+        link line: [ /usr/lib64/gcc/x86_64-suse-linux/16/collect2 -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccaV4y8x.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d691e /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/collect2] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so] ==> skip value of -plugin
+          arg [-plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccaV4y8x.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_d691e] ==> skip value of -o
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o]
+          arg [-L/usr/lib64/gcc/x86_64-suse-linux/16] ==> dir [/usr/lib64/gcc/x86_64-suse-linux/16]
+          arg [-L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64] ==> dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib] ==> dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib]
+          arg [-L/usr/lib64/gcc/x86_64-suse-linux/16/../../..] ==> dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-latomic_asneeded] ==> lib [atomic_asneeded]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/crtend.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/crtend.o]
+          arg [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o] ==> obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o]
+        ignore line: [collect2 version 16.2.1 20261106]
+        link line: [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccaV4y8x.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d691e /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o] ==> linker [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld]
+        link line: [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccaV4y8x.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d691e /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -plugin /usr/lib64/gcc/x86_64-suse-linux/16/liblto_plugin.so -plugin-opt=/usr/lib64/gcc/x86_64-suse-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccaV4y8x.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d691e /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o /usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o -L/usr/lib64/gcc/x86_64-suse-linux/16 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib -L/usr/lib64/gcc/x86_64-suse-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_d691e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib64/gcc/x86_64-suse-linux/16/crtend.o /usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o]
+        linker tool for 'CXX': /usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld -m;elf_x86_64
+        collapse obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crt1.o] ==> [/usr/lib64/crt1.o]
+        collapse obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crti.o] ==> [/usr/lib64/crti.o]
+        collapse obj [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64/crtn.o] ==> [/usr/lib64/crtn.o]
+        collapse library dir [/usr/lib64/gcc/x86_64-suse-linux/16] ==> [/usr/lib64/gcc/x86_64-suse-linux/16]
+        collapse library dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../lib64] ==> [/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/lib] ==> [/usr/x86_64-suse-linux/lib]
+        collapse library dir [/usr/lib64/gcc/x86_64-suse-linux/16/../../..] ==> [/usr/lib64]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;atomic_asneeded;c;gcc_s;gcc]
+        implicit objs: [/usr/lib64/crt1.o;/usr/lib64/crti.o;/usr/lib64/gcc/x86_64-suse-linux/16/crtbegin.o;/usr/lib64/gcc/x86_64-suse-linux/16/crtend.o;/usr/lib64/crtn.o]
+        implicit dirs: [/usr/lib64/gcc/x86_64-suse-linux/16;/usr/lib64;/lib64;/usr/x86_64-suse-linux/lib;/lib;/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/lib64/gcc/x86_64-suse-linux/16/../../../../x86_64-suse-linux/bin/ld" "-v"
+      GNU ld (GNU Binutils; openSUSE Tumbleweed) 2.47.0.20260921-3
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CTest.cmake:188 (find_program)"
+      - "CMakeLists.txt:6 (include)"
+    mode: "program"
+    variable: "MEMORYCHECK_COMMAND"
+    description: "Path to the memory checking command, used for memory error detection."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "purify"
+      - "valgrind"
+      - "boundscheck"
+      - "drmemory"
+      - "cuda-memcheck"
+      - "compute-sanitizer"
+    candidate_directories:
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/bin/"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/sbin/"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/home/sandro/.npm-global/bin/purify"
+      - "/home/sandro/.local/bin/purify"
+      - "/home/sandro/.cargo/bin/purify"
+      - "/usr/local/bin/purify"
+      - "/usr/bin/purify"
+      - "/bin/purify"
+      - "/snap/bin/purify"
+      - "/var/lib/snapd/snap/bin/purify"
+      - "/home/sandro/.dotnet/purify"
+      - "/home/sandro/.dotnet/tools/purify"
+      - "/usr/local/bin/purify"
+      - "/usr/local/sbin/purify"
+      - "/usr/local/purify"
+      - "/usr/bin/purify"
+      - "/usr/sbin/purify"
+      - "/usr/purify"
+      - "/bin/purify"
+      - "/sbin/purify"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/bin/purify"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/sbin/purify"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/purify"
+      - "/usr/X11R6/bin/purify"
+      - "/usr/X11R6/sbin/purify"
+      - "/usr/X11R6/purify"
+      - "/usr/pkg/bin/purify"
+      - "/usr/pkg/sbin/purify"
+      - "/usr/pkg/purify"
+      - "/opt/bin/purify"
+      - "/opt/sbin/purify"
+      - "/opt/purify"
+      - "/home/sandro/.npm-global/bin/valgrind"
+      - "/home/sandro/.local/bin/valgrind"
+      - "/home/sandro/.cargo/bin/valgrind"
+      - "/usr/local/bin/valgrind"
+      - "/usr/bin/valgrind"
+      - "/bin/valgrind"
+      - "/snap/bin/valgrind"
+      - "/var/lib/snapd/snap/bin/valgrind"
+      - "/home/sandro/.dotnet/valgrind"
+      - "/home/sandro/.dotnet/tools/valgrind"
+      - "/usr/local/bin/valgrind"
+      - "/usr/local/sbin/valgrind"
+      - "/usr/local/valgrind"
+      - "/usr/bin/valgrind"
+      - "/usr/sbin/valgrind"
+      - "/usr/valgrind"
+      - "/bin/valgrind"
+      - "/sbin/valgrind"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/bin/valgrind"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/sbin/valgrind"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/valgrind"
+      - "/usr/X11R6/bin/valgrind"
+      - "/usr/X11R6/sbin/valgrind"
+      - "/usr/X11R6/valgrind"
+      - "/usr/pkg/bin/valgrind"
+      - "/usr/pkg/sbin/valgrind"
+      - "/usr/pkg/valgrind"
+      - "/opt/bin/valgrind"
+      - "/opt/sbin/valgrind"
+      - "/opt/valgrind"
+      - "/home/sandro/.npm-global/bin/boundscheck"
+      - "/home/sandro/.local/bin/boundscheck"
+      - "/home/sandro/.cargo/bin/boundscheck"
+      - "/usr/local/bin/boundscheck"
+      - "/usr/bin/boundscheck"
+      - "/bin/boundscheck"
+      - "/snap/bin/boundscheck"
+      - "/var/lib/snapd/snap/bin/boundscheck"
+      - "/home/sandro/.dotnet/boundscheck"
+      - "/home/sandro/.dotnet/tools/boundscheck"
+      - "/usr/local/bin/boundscheck"
+      - "/usr/local/sbin/boundscheck"
+      - "/usr/local/boundscheck"
+      - "/usr/bin/boundscheck"
+      - "/usr/sbin/boundscheck"
+      - "/usr/boundscheck"
+      - "/bin/boundscheck"
+      - "/sbin/boundscheck"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/bin/boundscheck"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/sbin/boundscheck"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/boundscheck"
+      - "/usr/X11R6/bin/boundscheck"
+      - "/usr/X11R6/sbin/boundscheck"
+      - "/usr/X11R6/boundscheck"
+      - "/usr/pkg/bin/boundscheck"
+      - "/usr/pkg/sbin/boundscheck"
+      - "/usr/pkg/boundscheck"
+      - "/opt/bin/boundscheck"
+      - "/opt/sbin/boundscheck"
+      - "/opt/boundscheck"
+      - "/home/sandro/.npm-global/bin/drmemory"
+      - "/home/sandro/.local/bin/drmemory"
+      - "/home/sandro/.cargo/bin/drmemory"
+      - "/usr/local/bin/drmemory"
+      - "/usr/bin/drmemory"
+      - "/bin/drmemory"
+      - "/snap/bin/drmemory"
+      - "/var/lib/snapd/snap/bin/drmemory"
+      - "/home/sandro/.dotnet/drmemory"
+      - "/home/sandro/.dotnet/tools/drmemory"
+      - "/usr/local/bin/drmemory"
+      - "/usr/local/sbin/drmemory"
+      - "/usr/local/drmemory"
+      - "/usr/bin/drmemory"
+      - "/usr/sbin/drmemory"
+      - "/usr/drmemory"
+      - "/bin/drmemory"
+      - "/sbin/drmemory"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/bin/drmemory"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/sbin/drmemory"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/drmemory"
+      - "/usr/X11R6/bin/drmemory"
+      - "/usr/X11R6/sbin/drmemory"
+      - "/usr/X11R6/drmemory"
+      - "/usr/pkg/bin/drmemory"
+      - "/usr/pkg/sbin/drmemory"
+      - "/usr/pkg/drmemory"
+      - "/opt/bin/drmemory"
+      - "/opt/sbin/drmemory"
+      - "/opt/drmemory"
+      - "/home/sandro/.npm-global/bin/cuda-memcheck"
+      - "/home/sandro/.local/bin/cuda-memcheck"
+      - "/home/sandro/.cargo/bin/cuda-memcheck"
+      - "/usr/local/bin/cuda-memcheck"
+      - "/usr/bin/cuda-memcheck"
+      - "/bin/cuda-memcheck"
+      - "/snap/bin/cuda-memcheck"
+      - "/var/lib/snapd/snap/bin/cuda-memcheck"
+      - "/home/sandro/.dotnet/cuda-memcheck"
+      - "/home/sandro/.dotnet/tools/cuda-memcheck"
+      - "/usr/local/bin/cuda-memcheck"
+      - "/usr/local/sbin/cuda-memcheck"
+      - "/usr/local/cuda-memcheck"
+      - "/usr/bin/cuda-memcheck"
+      - "/usr/sbin/cuda-memcheck"
+      - "/usr/cuda-memcheck"
+      - "/bin/cuda-memcheck"
+      - "/sbin/cuda-memcheck"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/bin/cuda-memcheck"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/sbin/cuda-memcheck"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/cuda-memcheck"
+      - "/usr/X11R6/bin/cuda-memcheck"
+      - "/usr/X11R6/sbin/cuda-memcheck"
+      - "/usr/X11R6/cuda-memcheck"
+      - "/usr/pkg/bin/cuda-memcheck"
+      - "/usr/pkg/sbin/cuda-memcheck"
+      - "/usr/pkg/cuda-memcheck"
+      - "/opt/bin/cuda-memcheck"
+      - "/opt/sbin/cuda-memcheck"
+      - "/opt/cuda-memcheck"
+      - "/home/sandro/.npm-global/bin/compute-sanitizer"
+      - "/home/sandro/.local/bin/compute-sanitizer"
+      - "/home/sandro/.cargo/bin/compute-sanitizer"
+      - "/usr/local/bin/compute-sanitizer"
+      - "/usr/bin/compute-sanitizer"
+      - "/bin/compute-sanitizer"
+      - "/snap/bin/compute-sanitizer"
+      - "/var/lib/snapd/snap/bin/compute-sanitizer"
+      - "/home/sandro/.dotnet/compute-sanitizer"
+      - "/home/sandro/.dotnet/tools/compute-sanitizer"
+      - "/usr/local/bin/compute-sanitizer"
+      - "/usr/local/sbin/compute-sanitizer"
+      - "/usr/local/compute-sanitizer"
+      - "/usr/bin/compute-sanitizer"
+      - "/usr/sbin/compute-sanitizer"
+      - "/usr/compute-sanitizer"
+      - "/bin/compute-sanitizer"
+      - "/sbin/compute-sanitizer"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/bin/compute-sanitizer"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/sbin/compute-sanitizer"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/compute-sanitizer"
+      - "/usr/X11R6/bin/compute-sanitizer"
+      - "/usr/X11R6/sbin/compute-sanitizer"
+      - "/usr/X11R6/compute-sanitizer"
+      - "/usr/pkg/bin/compute-sanitizer"
+      - "/usr/pkg/sbin/compute-sanitizer"
+      - "/usr/pkg/compute-sanitizer"
+      - "/opt/bin/compute-sanitizer"
+      - "/opt/sbin/compute-sanitizer"
+      - "/opt/compute-sanitizer"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CTest.cmake:196 (find_program)"
+      - "CMakeLists.txt:6 (include)"
+    mode: "program"
+    variable: "COVERAGE_COMMAND"
+    description: "Path to the coverage program that CTest uses for performing coverage inspection"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcov"
+    candidate_directories:
+      - "/home/sandro/.npm-global/bin/"
+      - "/home/sandro/.local/bin/"
+      - "/home/sandro/.cargo/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/sandro/.dotnet/"
+      - "/home/sandro/.dotnet/tools/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/bin/"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/sbin/"
+      - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/home/sandro/.npm-global/bin/gcov"
+      - "/home/sandro/.local/bin/gcov"
+      - "/home/sandro/.cargo/bin/gcov"
+      - "/usr/local/bin/gcov"
+    found: "/usr/bin/gcov"
+    search_context:
+      ENV{PATH}:
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.npm-global/bin"
+        - "/home/sandro/.local/bin"
+        - "/home/sandro/.cargo/bin"
+        - "/home/sandro/.local/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/snap/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+        - "/home/sandro/.dotnet"
+        - "/home/sandro/.dotnet/tools"
+      CMAKE_INSTALL_PREFIX: "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/sandro/Projects/CPP/cmaketraining/out/install/GCC 15.2.1 x86_64-suse-linux"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+...
